@@ -1,0 +1,9 @@
+.pio
+.pioenvs
+.piolibdeps
+.vscode/*
+!.vscode/extensions.json
+*.pyc
+__pycache__/
+.DS_Store
+agent-tools/
